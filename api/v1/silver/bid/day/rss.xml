@@ -5,16 +5,16 @@
  <description>Bid price in CAD and USD</description>
  <link>https://www.curiositry.com/free-silver-price-api/</link>
  <atom:link href="https://www.curiositry.com/free-silver-price-api/api/v1/silver/bid/day/rss.xml" rel="self" type="application/rss+xml" />
- <lastBuildDate>Tue, 29 Dec 2026 19:30:11 +0000</lastBuildDate>
- <pubDate>Tue, 29 Dec 2026 19:30:11 +0000</pubDate>
+ <lastBuildDate>Tue, 29 Dec 2026 22:30:14 +0000</lastBuildDate>
+ <pubDate>Tue, 29 Dec 2026 22:30:14 +0000</pubDate>
  <ttl>180</ttl>
 
  <item>
-  <title>Silver price as of 19:30:11 UTC on 2026:12:29: $40.9 USD (58.96 CAD)</title>
-  <description>The bid price for silver was $40.9 USD (58.96 CAD) as of 2026-12-29T19:30:11.277408+00:00.</description>
+  <title>Silver price as of 22:30:14 UTC on 2026:12:29: $41.07 USD (59.18 CAD)</title>
+  <description>The bid price for silver was $41.07 USD (59.18 CAD) as of 2026-12-29T22:30:14.132761+00:00.</description>
   <link>https://www.curiositry.com/free-silver-price-api/</link>
-  <pubDate>Tue, 29 Dec 2026 19:30:11 +0000</pubDate>
-  <guid isPermaLink="false">1798572611.2774372</guid>
+  <pubDate>Tue, 29 Dec 2026 22:30:14 +0000</pubDate>
+  <guid isPermaLink="false">1798583414.1328037</guid>
  </item>
 
 </channel>
